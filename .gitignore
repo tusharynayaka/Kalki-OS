@@ -1,0 +1,10 @@
+# build outputs
+*.o
+kalki.bin
+kalki.iso
+iso/boot/kalki.bin
+
+# editor swap/backup files
+*.swp
+*.swo
+*~
